@@ -7,10 +7,10 @@ title: "Animals"
 
 ### 🦁 Cow
 Category: Mammal  
-<img src="/assets/images/cow.jpg" width="250">
+<img src="{{ site.baseurl }}/assets/images/cow.jpg" width="250">
 
 ---
 
 ### 🐱 Cat
 Category: Mammal  
-<img src="/assets/images/cat.jpg" width="250">
+<img src="{{ site.baseurl }}/assets/images/cat.jpg" width="250">
